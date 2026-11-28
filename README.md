@@ -1,3 +1,5 @@
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,2:203a43,3:2c5364&height=220&section=header&text=Muhammad%20Tamir%20Ramadhan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Teknik%20Informatika%20%C2%B7%20Semester%205&descSize=18&descAlignY=55)
+
 # Hi, I'm Muhammad Tamir Ramadhan 👋
 
 **`tmr` · Teknik Informatika · Semester 5**
@@ -39,9 +41,9 @@ Informatics Engineering student who learns by building — from desktop programs
 
 ## 📊 GitHub Stats
 
-![Tamir's GitHub stats](https://github-readme-stats.vercel.app/api?username=tmrmdn&show_icons=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tmrmdn&layout=compact&theme=default)
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=tmrmdn&theme=default)
+![Tamir's GitHub stats](https://github-readme-stats.vercel.app/api?username=tmrmdn&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tmrmdn&layout=compact&theme=dark)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=tmrmdn&theme=dark)
 
 ---
 
