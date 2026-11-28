@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,2:203a43,3:2c5364&height=220&section=header&text=Muhammad%20Tamir%20Ramadhan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Teknik%20Informatika%20%C2%B7%20Semester%205&descSize=18&descAlignY=55)
+![Phrolova — Wuthering Waves](https://images.alphacoders.com/140/thumb-1920-1408996.png)
 
 # Hi, I'm Muhammad Tamir Ramadhan 👋
 
@@ -52,3 +52,4 @@ Informatics Engineering student who learns by building — from desktop programs
 - GitHub: [@tmrmdn](https://github.com/tmrmdn)
 
 *Profile README — built up project by project.*
+*Banner: Phrolova from Wuthering Waves, via Wallpaper Abyss.*
