@@ -1,5 +1,11 @@
 ![Phrolova — Wuthering Waves](https://images.alphacoders.com/140/thumb-1920-1408996.png)
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Teknik+Informatika+%E2%80%A2+Semester+5;C%2B%2B+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+JavaScript;HTML+%E2%80%A2+CSS+%E2%80%A2+MySQL)](https://git.io/typing-svg)
+
+</div>
+
 # Hi, I'm Muhammad Tamir Ramadhan 👋
 
 **`tmr` · Teknik Informatika · Semester 5**
@@ -44,6 +50,17 @@ Informatics Engineering student who learns by building — from desktop programs
 ![Tamir's GitHub stats](https://github-readme-stats.vercel.app/api?username=tmrmdn&show_icons=true&theme=dark)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tmrmdn&layout=compact&theme=dark)
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=tmrmdn&theme=dark)
+
+## 🐍 Contribution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tmrmdn/tmrmdn/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tmrmdn/tmrmdn/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tmrmdn/tmrmdn/output/github-contribution-grid-snake.svg">
+</picture>
+
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tmrmdn&theme=github_dark)
+![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tmrmdn&theme=github_dark)
 
 ---
 
