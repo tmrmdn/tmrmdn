@@ -15,6 +15,8 @@ Informatics Engineering student who learns by building — from desktop programs
 - 🔭 Currently working on: **phishing website detection** (machine learning) and **product surface defect detection** (image processing)
 - 🌱 Currently learning: software development, databases, and machine learning
 - 💻 I like projects that actually run end to end — code, data, results, and a demo
+- 💬 Ask me about: Python, web apps, and machine learning
+- ⚡ Fun fact: I named my AI assistant Palico, after the Palico cats from Monster Hunter
 
 ---
 
