@@ -1,4 +1,4 @@
-![Phrolova — Wuthering Waves](https://images.alphacoders.com/140/thumb-1920-1408996.png)
+![Phrolova — Wuthering Waves](banner-phrolova.jpg)
 
 <div align="center">
 
@@ -71,4 +71,4 @@ Informatics Engineering student who learns by building — from desktop programs
 - GitHub: [@tmrmdn](https://github.com/tmrmdn)
 
 *Profile README — built up project by project.*
-*Banner: Phrolova from Wuthering Waves, via Wallpaper Abyss.*
+*Banner: Phrolova from Wuthering Waves.*
